@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -34,6 +34,15 @@ This release closes the following issue:
 
 <details>
 
+-   [`01da531`](https://github.com/stdlib-js/stdlib/commit/01da531eb079a2961cf84bdc3d3c75acf4474d3c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/variance` [(#17107)](https://github.com/stdlib-js/stdlib/pull/17107) _(by Kartik)_
+-   [`bd93a3e`](https://github.com/stdlib-js/stdlib/commit/bd93a3e39b02af88a3c8e5f844633294909045ef) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/stdev` [(#17108)](https://github.com/stdlib-js/stdlib/pull/17108) _(by Kartik)_
+-   [`b6fc38a`](https://github.com/stdlib-js/stdlib/commit/b6fc38abab66df01c761edf1c8883d081a626d29) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/entropy` [(#17159)](https://github.com/stdlib-js/stdlib/pull/17159) _(by Kartik)_
+-   [`6fb4fe6`](https://github.com/stdlib-js/stdlib/commit/6fb4fe652cf5d028f1743e9f2d521dc4e96cd796) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/kurtosis` [(#17160)](https://github.com/stdlib-js/stdlib/pull/17160) _(by Kartik)_
+-   [`1164970`](https://github.com/stdlib-js/stdlib/commit/11649700c463eb5ab15375164be70f8ae765fad0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/cdf` [(#17128)](https://github.com/stdlib-js/stdlib/pull/17128) _(by Kartik)_
+-   [`85f7877`](https://github.com/stdlib-js/stdlib/commit/85f7877ed99bc8079370f9c172c7d180438304c5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/mode` [(#17187)](https://github.com/stdlib-js/stdlib/pull/17187) _(by Kartik)_
+-   [`fde5e54`](https://github.com/stdlib-js/stdlib/commit/fde5e54960d2f099cd1a456a15dc807a1f7cc90a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/quantile` [(#17188)](https://github.com/stdlib-js/stdlib/pull/17188) _(by Kartik)_
+-   [`abf71a4`](https://github.com/stdlib-js/stdlib/commit/abf71a414cc22560aa952aef85b9bd291a7e874f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/skewness` [(#17189)](https://github.com/stdlib-js/stdlib/pull/17189) _(by Kartik)_
+-   [`0ebc1f0`](https://github.com/stdlib-js/stdlib/commit/0ebc1f05ac20f2fa6cb7e0d3dcaf41d06cc3c6e2) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/mean` [(#17086)](https://github.com/stdlib-js/stdlib/pull/17086) _(by Kartik)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`343ead9`](https://github.com/stdlib-js/stdlib/commit/343ead96836e3b069ce48b9d749ce4881174dd2d) - **test:** migrate `stats/base/dists/invgamma/quantile` to ULP-based assertions [(#16004)](https://github.com/stdlib-js/stdlib/pull/16004) _(by Athan Reines)_
 -   [`e172448`](https://github.com/stdlib-js/stdlib/commit/e1724483c89513382e2ec42ab45b638c122ae549) - **docs:** add `entropy` property docs to `stats/base/dists/invgamma/ctor` [(#15598)](https://github.com/stdlib-js/stdlib/pull/15598) _(by Philipp Burckhardt)_
@@ -75,10 +84,11 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Kartik
 -   Lokesh Ranjan
 -   Om-A-osc
 -   Philipp Burckhardt
